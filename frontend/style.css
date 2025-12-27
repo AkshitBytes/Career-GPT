@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Empty State */
+.empty-state {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.empty-state h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.empty-state p {
+    color: #666;
+    margin-top: 8px;
+}
+
+/* Chat Mode */
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.hidden {
+    display: none;
+}
+
+.chat-header {
+    text-align: center;
+    padding: 14px;
+    font-weight: 500;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Messages */
+.message {
+    max-width: 720px;
+    margin: 0 auto 18px auto;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.user {
+    font-weight: 500;
+}
+
+.bot {
+    color: #111;
+}
+
+/* Input */
+.input-area {
+    border-top: 1px solid #e5e5e5;
+    padding: 14px;
+    display: flex;
+    justify-content: center;
+}
+
+.input-area input {
+    width: 700px;
+    max-width: 90%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    outline: none;
+}
+
+.input-area button {
+    margin-left: 8px;
+    padding: 14px 18px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: #000;
+    color: white;
+    cursor: pointer;
+}
